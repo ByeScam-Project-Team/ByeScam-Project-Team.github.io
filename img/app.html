@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下載詐不倒</title>
+<meta name="description" content="詐不倒，跨裝置主動式 AI 防詐平台。下載 Android App 與 Windows 版。">
+<style>
+:root{--bg:#fbf8ee;--card:#fff;--fg:#14301f;--mute:#5c6c60;--green:#155232;--g1:#cfeab8;--g2:#e6f3d9;--b1:#cfe3ef;--o1:#fdeccd;--or:#ef6a00;--line:#e0e8d6;--pill:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#131a14;--card:#1d2720;--fg:#eef4ea;--mute:#a7b5a5;--green:#9bd49a;--g1:#274a2c;--g2:#22352a;--b1:#1f3d50;--o1:#4a3720;--or:#ffa066;--line:#33433a;--pill:#14201a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:17px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:hidden}
+.top{position:relative;background:linear-gradient(var(--bg),var(--g2));padding:24px 18px 46px}
+.top::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-1px;height:34px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+header{max-width:480px;margin:auto;display:grid;grid-template-columns:38% 1fr;gap:12px;align-items:center}
+.bot{position:relative}.bot img{width:100%;display:block;animation:hop 2.6s ease-in-out infinite}
+.bot svg{position:absolute;left:-4px;top:2px;width:34px}
+h1{font-size:clamp(2.6rem,13vw,3.5rem);line-height:1.05;margin:0;color:var(--green);letter-spacing:.03em}
+header p{margin:6px 0 9px;font-weight:700;font-size:.93rem}
+.slogan{display:inline-block;background:var(--pill);border-radius:999px;padding:5px 14px;font-weight:800;font-size:clamp(1rem,4.6vw,1.2rem);box-shadow:0 3px 8px rgba(30,70,30,.14);white-space:nowrap}
+.slogan em{font-style:normal;color:var(--or)}
+main{max-width:480px;margin:-8px auto 0;padding:0 16px 40px;display:flex;flex-direction:column;gap:16px;position:relative}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dl a{display:flex;flex-direction:column;gap:12px;border-radius:20px;padding:16px 12px 12px;color:var(--fg);text-decoration:none;background:var(--g1);transition:transform .15s}
+.dl a.w{background:var(--b1)}
+.dl a:active,.home:active{transform:scale(.97)}
+.dl .h{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.06rem;line-height:1.25;min-height:54px}
+.dl svg{width:44px;height:44px;flex:none}
+.dl b{display:flex;align-items:center;justify-content:center;gap:6px;background:#155232;color:#fff;border-radius:999px;min-height:46px;font-size:1.02rem}
+.dl b svg{width:20px;height:20px}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 10px;text-align:center;font-size:.86rem;color:#5b6b60}
+.home{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;border-radius:20px;background:var(--o1);color:var(--fg);text-decoration:none;font-weight:800;font-size:1.16rem;transition:transform .15s}
+.home svg{width:34px;height:34px}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 14px 12px;margin-top:14px;box-shadow:0 3px 10px rgba(30,70,30,.06)}
+h2{display:inline-block;font-size:1.12rem;margin:-16px 0 6px -2px;padding:4px 18px;border-radius:14px;background:var(--g1);color:var(--green)}
+ul,ol{margin:0;padding:0;list-style:none}
+.feat li{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-weight:700}.feat li:first-child{border:0}.feat svg{width:44px;height:44px}
+.ins{display:grid;grid-template-columns:76px 1fr;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.ins:first-of-type{border:0}
+.ins>div{text-align:center;font-weight:700;font-size:.86rem;line-height:1.3}.ins>div svg{width:36px;height:36px;display:block;margin:0 auto 2px}
+.ins ol{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;counter-reset:s}
+.ins li{counter-increment:s;background:var(--g2);border-radius:12px;padding:14px 4px 9px;text-align:center;font-weight:700;font-size:.87rem;line-height:1.3;position:relative;display:flex;align-items:center;justify-content:center;min-height:62px}
+.ins li::before{content:counter(s);position:absolute;top:-8px;left:-4px;width:23px;height:23px;border-radius:50%;background:#155232;color:#fff;font-size:.8rem;line-height:23px}
+.priv{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;color:var(--fg);font-weight:700;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none}.priv svg{width:24px;height:24px}
+a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+#ios{margin:0;text-align:center;background:var(--o1);border-radius:14px;padding:10px;font-weight:700}
+[hidden]{display:none!important}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
+@media (prefers-reduced-motion:reduce){.bot img{animation:none}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.priv{min-height:60px;text-align:center;line-height:1.3}
+.bot img{position:relative;z-index:1}.ring{position:absolute;inset:8%;border:3px solid #8fcb6a;border-radius:50%;animation:ring 3s ease-out infinite}.r2{animation-delay:1.5s}
+.demo{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 14px 14px;min-height:214px;overflow:hidden;box-shadow:0 8px 22px rgba(30,70,30,.10)}
+.tag{position:absolute;left:14px;top:9px;font-size:.78rem;color:var(--mute)}
+.msg{max-width:84%;background:var(--g2);border-radius:4px 16px 16px 16px;padding:8px 13px;margin-bottom:8px;font-size:.98rem}.m2{background:var(--o1)}
+.scan{position:absolute;left:0;right:0;top:0;height:44px;background:linear-gradient(transparent,rgba(86,200,90,.38));border-bottom:2px solid #44b04a;opacity:0}
+.warn{display:flex;align-items:center;gap:12px;background:#c2352f;color:#fff;border-radius:16px;padding:9px 14px;font-size:.95rem;box-shadow:0 8px 18px rgba(150,30,25,.3)}.warn img{width:52px}.warn b{display:block;font-size:1.35rem;line-height:1.2}
+.dl b{position:relative;overflow:hidden}.dl b::after{content:"";position:absolute;inset:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:translateX(-160%);animation:shine 3.6s infinite}.dl .w b::after{animation-delay:.5s}
+@keyframes ring{from{transform:scale(.75);opacity:.8}to{transform:scale(1.35);opacity:0}}
+@keyframes shine{55%,100%{transform:translateX(330%)}}
+@media (prefers-reduced-motion:no-preference){
+.m1{animation:a1 8s infinite both}.m2{animation:a2 8s infinite both}.scan{animation:sc 8s infinite both}.warn{animation:wa 8s infinite both}
+h1,header p,.slogan{animation:rise .6s both}header p{animation-delay:.12s}.slogan{animation-delay:.24s}
+.feat li svg{animation:wob 3.4s ease-in-out infinite}.feat li:nth-child(2) svg{animation-delay:.5s}.feat li:nth-child(3) svg{animation-delay:1s}
+@supports (animation-timeline:view()){section,.two,.home{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+@keyframes rise{from{opacity:.2;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes wob{0%,86%,100%{transform:none}90%{transform:rotate(-9deg) scale(1.08)}95%{transform:rotate(9deg) scale(1.08)}}
+@keyframes a1{0%{opacity:0;transform:translateY(12px)}5%,97%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes a2{0%,16%{opacity:0;transform:translateY(12px)}21%,97%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes sc{0%,27%{opacity:0;transform:translateY(0)}30%{opacity:1}43%{opacity:1;transform:translateY(170px)}46%,100%{opacity:0;transform:translateY(170px)}}
+@keyframes wa{0%,45%{opacity:0;transform:scale(.6)}50%{opacity:1;transform:scale(1.06)}53%,97%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="an" viewBox="0 0 48 48"><g fill="#3fa535"><path d="M11 19h26v17a3 3 0 0 1-3 3H14a3 3 0 0 1-3-3z"/><path d="M11 17a13 11 0 0 1 26 0z"/><rect x="4" y="19" width="5" height="15" rx="2.5"/><rect x="39" y="19" width="5" height="15" rx="2.5"/><rect x="16" y="36" width="5" height="10" rx="2.5"/><rect x="27" y="36" width="5" height="10" rx="2.5"/></g><path d="M16 3l3 5M32 3l-3 5" stroke="#3fa535" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="12.5" r="1.5" fill="#fff"/><circle cx="29" cy="12.5" r="1.5" fill="#fff"/></symbol>
+<symbol id="wi" viewBox="0 0 48 48"><path fill="#1879c4" d="M4 10l17-2.4V23H4zM23 7.3L44 4v19H23zM4 25h17v15.4L4 38zM23 25h21v19l-21-3.3z"/></symbol>
+<symbol id="dn" viewBox="0 0 24 24"><path d="M12 3v11m-5-4.500l5 5 5-5M4 20h16" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<div class="top"><header>
+<div class="bot"><span class="ring"></span><span class="ring r2"></span><img src="/img/mascot-wink.webp" alt="詐不倒吉祥物"><svg viewBox="0 0 34 40" aria-hidden="true"><path d="M27 4l4 10M13 11l9 9M4 26l12 3" stroke="#ffb400" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div><h1>詐不倒</h1><p>跨裝置主動式 AI 防詐平台</p><span class="slogan">讓防詐<em>早一步介入</em></span></div>
+</header></div>
+<main>
+<p id="ios" hidden>iPhone 目前不支援，可以用 Android 手機或 Windows 電腦下載。</p>
+<div class="demo" aria-label="示意動畫：收到詐騙訊息時，詐不倒主動示警"><span class="tag">示意動畫</span>
+<div class="msg m1">今天過得好嗎？</div><div class="msg m2">包裹被海關扣押了，你先幫我轉帳 2 萬保證金！</div><div class="scan"></div>
+<div class="warn"><img src="/img/mascot-shield.webp" alt=""><div><b>高度可疑</b>要求先轉帳，請不要照做</div></div></div>
+<div class="dl">
+<a href="https://github.com/ByeScam-Project-Team/ByeScam-App-Releases/releases/latest/download/ByeScam.apk"><span class="h"><svg aria-hidden="true"><use href="#an"/></svg>Android App</span><b><svg aria-hidden="true"><use href="#dn"/></svg>下載</b></a>
+<a class="w" id="win" href="https://github.com/ByeScam-Project-Team/ByeScam-App-Releases/releases/download/desktop-latest/ByeScam-Desktop.exe"><span class="h"><svg aria-hidden="true"><use href="#wi"/></svg>Windows 版</span><b><svg aria-hidden="true"><use href="#dn"/></svg>下載</b></a>
+</div>
+<p class="dates"><span id="apk-date" hidden></span><span id="win-date" hidden></span></p>
+<a class="home" href="/"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#cf7410" d="M17 3L2 16.500h4V30h8v-9h6v9h8V16.500h4z"/></svg>前往官網首頁</a>
+<section><h2>三大特色</h2><ul class="feat">
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="3" width="24" height="42" rx="5" fill="#fff" stroke="#155232" stroke-width="3.500"/><path d="M24 14l9 16H15z" fill="#f04e23"/><path d="M24 19v5m0 3v.5" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/></svg>螢幕出現詐騙內容時主動示警</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#3f9142"><circle cx="11" cy="18" r="5.500"/><circle cx="37" cy="18" r="5.500"/><path d="M1 38c0-9 4-13 10-13s7 3 8 6l-3 7zM47 38c0-9-4-13-10-13s-7 3-8 6l3 7z"/></g><g fill="#1f6a37"><circle cx="24" cy="14" r="7.500"/><path d="M11 42c0-12 5-18 13-18s13 6 13 18z"/></g></svg>同步通知守護人，協助查證</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 4v6m8-6v6m8-6v6M16 38v6m8-6v6m8-6v6M4 16h6m-6 8h6m-6 8h6M38 16h6m-6 8h6m-6 8h6" stroke="#ffb400" stroke-width="3" stroke-linecap="round"/><rect x="10" y="10" width="28" height="28" rx="6" fill="#1f6a37"/><text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Arial">AI</text></svg>平時用 AI 練習辨識詐騙</li>
+</ul></section>
+<div class="two"><a class="priv" href="/img/install.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8.500 8h7M8.500 12h7M8.500 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>安裝方式</a><a class="priv" href="/privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.400 9-8 11-4.600-2-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>隱私權與<br>安全說明</a></div>
+</main>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.getElementById("ios").hidden=false</script>
+<script>
+
+(function(){
+  if (!window.fetch) return;
+  function show(id, y, m, d){ var el = document.getElementById(id); if (!el) return;
+    el.textContent = '更新日期：' + y + '/' + m + '/' + d; el.hidden = false; }
+  fetch('/img/apk_sha256.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
+    var m = /(\d{4})(\d{2})(\d{2})-\d{4}/.exec((t || '').split(/\r?\n/)[1] || '');
+    if (m) show('apk-date', m[1], m[2], m[3]);
+  }).catch(function(){});
+  fetch('/img/desktop_release.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(((t || '').split(/\r?\n/)[1] || '').trim());
+    if (m) show('win-date', m[1], m[2], m[3]);
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

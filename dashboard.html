@@ -1,0 +1,1262 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>防詐情報站｜詐不倒</title>
+<meta name="description" content="詐不倒防詐情報站：近期防詐提醒、165 打詐儀錶板全國案件概況、最近發現的仿冒網址、真假情境小練習與詐不倒查證統計。">
+<script>
+  
+  (function(){
+    try{
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    }catch(e){}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="fonts-home.css" rel="stylesheet">
+<style>
+  
+  :root{
+    --paper:#DCE3D3;
+    --ink:#4A3E32;
+    --ink-soft:#405347;
+    --slate:#47584B;
+    --hair:rgba(74,62,50,0.10);
+    --hair-strong:rgba(74,62,50,0.20);
+    --violet:#6E8F6C;
+    --violet-dark:#516B4F;
+    --violet-soft:rgba(110,143,108,0.15);
+    --pink-soft:rgba(139,94,60,0.12);
+    --alert:#A05B4E;
+    --alert-soft:rgba(160,91,78,0.12);
+    --warn:#B0906A;
+    --warn-soft:rgba(176,144,106,0.16);
+    --ok:#5A7A52;
+    --ok-soft:rgba(90,122,82,0.12);
+    --card-solid:#FFFFFF;
+    
+    --tone-tips:#E5F0DF;    --tone-tips-edge:#C6DBBB;
+    --tone-nation:#E6ECF2;  --tone-nation-edge:#C7D3DF;
+    --tone-cases:#FFFFFF;   --tone-cases-edge:rgba(74,62,50,.12);
+    --tone-quiz:#FBF3D5;    --tone-quiz-edge:#E9DAA3;
+    --tone-band:#DFEBD8;    --tone-band-edge:#C3D8B9;
+    --tone-card:#FFFFFF;    --tone-card-edge:rgba(74,62,50,.10);
+    --surface:#FFFFFF;
+    --tt-bg:#1E2A23;        --tt-ink:#F3F7F1;        --tt-sub:#B9C9BC;
+    --nation-line:#4F6E8C;
+    --shadow-sm:0 2px 12px rgba(43,33,27,0.06);
+    --radius-lg:22px;
+    --radius-md:16px;
+    --font-display:'Playfair Display','Noto Serif TC',serif;
+    --font-body:'Plus Jakarta Sans','Noto Sans TC',sans-serif;
+    --font-mono:'JetBrains Mono',monospace;
+    --topbar-bg:rgba(220,227,211,0.85);
+    --cta-text:#F7FBF7;
+    --glass-a:rgba(255,255,252,.78);
+    --glass-b:rgba(250,250,245,.58);
+    --glass-edge:rgba(255,255,255,.98);
+    --glass-edge-fade:rgba(255,255,255,.14);
+    --glass-shadow:0 3px 9px rgba(41,67,47,.055),0 18px 42px rgba(48,73,50,.085),0 38px 80px rgba(48,73,50,.04);
+    --glass-shadow-hover:0 8px 18px rgba(41,67,47,.09),0 26px 56px rgba(48,73,50,.13),0 48px 90px rgba(48,73,50,.055);
+    --button-green:#1F5342;
+    --button-emerald:#28775A;
+    --bar-track:rgba(74,62,50,.07);
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    color-scheme:light;
+  }
+  html[data-theme="dark"]{
+    --paper:#232A20;
+    --ink:#E9E2D4;
+    --ink-soft:#D5E0D1;
+    --slate:#C7D2C3;
+    --hair:rgba(233,226,212,0.10);
+    --hair-strong:rgba(233,226,212,0.18);
+    --violet:#8CAD86;
+    --violet-dark:#B7CDAE;
+    --violet-soft:rgba(140,173,134,0.16);
+    --pink-soft:rgba(201,149,104,0.16);
+    --alert:#D08A7B;
+    --alert-soft:rgba(194,121,106,0.18);
+    --warn:#D3B184;
+    --warn-soft:rgba(199,165,122,0.18);
+    --ok:#9DC191;
+    --ok-soft:rgba(138,174,126,0.16);
+    --card-solid:#262D28;
+    --tone-tips:#1F2F25;    --tone-tips-edge:#33503C;
+    --tone-nation:#1E2730;  --tone-nation-edge:#34465A;
+    --tone-cases:#252B27;   --tone-cases-edge:rgba(233,226,212,.12);
+    --tone-quiz:#2D291A;    --tone-quiz-edge:#504628;
+    --tone-band:#1B2A21;    --tone-band-edge:#2F4A38;
+    --tone-card:#26322A;    --tone-card-edge:rgba(233,226,212,.10);
+    --surface:#2C332E;
+    --tt-bg:#F1F5EE;        --tt-ink:#1C2520;        --tt-sub:#55665A;
+    --nation-line:#9DBAD6;
+    --shadow-sm:0 2px 14px rgba(0,0,0,0.4);
+    --topbar-bg:rgba(35,42,32,0.78);
+    --cta-text:#F8FCF8;
+    --glass-a:rgba(43,57,46,.87);
+    --glass-b:rgba(30,43,36,.77);
+    --glass-edge:rgba(211,236,213,.28);
+    --glass-edge-fade:rgba(211,236,213,.035);
+    --glass-shadow:0 4px 12px rgba(0,0,0,.2),0 20px 46px rgba(0,0,0,.24),0 38px 90px rgba(0,0,0,.12);
+    --glass-shadow-hover:0 7px 18px rgba(0,0,0,.28),0 28px 62px rgba(0,0,0,.34),0 50px 100px rgba(0,0,0,.17);
+    --button-green:#215641;
+    --button-emerald:#2B7555;
+    --bar-track:rgba(233,226,212,.08);
+    color-scheme:dark;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--font-body);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(ellipse 780px 560px at 8% 5%,rgba(119,153,126,.16),transparent 72%),
+      radial-gradient(ellipse 720px 580px at 92% 52%,rgba(190,205,170,.13),transparent 76%),
+      linear-gradient(145deg,#D7E2D5 0%,#EDF1E8 46%,#F6F2E9 100%);
+    background-color:#EDF1E8;
+    transition:background-color .3s ease,color .3s ease;
+    min-height:100vh;display:flex;flex-direction:column;
+  }
+  html[data-theme="dark"] body{
+    background:
+      radial-gradient(ellipse 820px 600px at 10% 3%,rgba(95,143,112,.15),transparent 72%),
+      radial-gradient(ellipse 720px 600px at 90% 55%,rgba(101,124,92,.10),transparent 76%),
+      linear-gradient(145deg,#1C2922 0%,#26342B 50%,#30362D 100%);
+    background-color:#26342B;
+  }
+  main{flex:1;}
+  a{color:inherit;}
+  img{display:block;max-width:100%;}
+  button{font:inherit;cursor:pointer;}
+  :focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:6px;}
+  [hidden]{display:none !important;}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 32px;}
+  .num,.intro h1,.panel-title,.top1-tag{font-variant-numeric:lining-nums tabular-nums;}
+
+  .topbar{
+    position:sticky;top:0;z-index:60;width:100%;
+    background:var(--topbar-bg);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--hair);box-shadow:var(--shadow-sm);
+  }
+  .topbar-inner{max-width:1280px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+  .brand{display:flex;align-items:center;gap:11px;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:-0.01em;text-decoration:none;}
+  .brand-mark{width:48px;height:48px;border-radius:50%;background:var(--card-solid);border:1px solid var(--hair);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 6px 16px rgba(20,30,24,0.18);overflow:hidden;}
+  .brand-mark img{width:100%;height:100%;object-fit:cover;}
+  .nav-links{display:flex;align-items:center;gap:28px;}
+  .nav-links a{font-size:0.9rem;font-weight:600;color:var(--ink-soft);text-decoration:none;position:relative;padding:4px 0;}
+  .nav-links a::after{content:'';position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--violet);transition:width .25s ease;}
+  .nav-links a:hover::after,.nav-links a[aria-current="page"]::after{width:100%;}
+  .nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--ink);}
+  .nav-right{display:flex;align-items:center;gap:14px;}
+  .nav-cta{
+    font-size:0.85rem;font-weight:700;color:#fff;padding:11px 22px;border-radius:10px;text-decoration:none;white-space:nowrap;
+    background:linear-gradient(105deg,var(--button-green),var(--button-emerald),var(--button-green));
+    background-size:220% 100%;background-position:0% 50%;box-shadow:0 8px 20px rgba(20,30,24,0.18);
+    transition:transform .25s ease,box-shadow .25s ease,background-position .45s ease;
+  }
+  .nav-cta:hover{background-position:100% 50%;transform:translateY(-2px) scale(1.025);box-shadow:0 14px 30px rgba(20,30,24,.24);}
+  .theme-toggle{width:38px;height:38px;border-radius:10px;flex-shrink:0;border:1px solid var(--hair-strong);background:transparent;color:var(--ink-soft);
+    display:flex;align-items:center;justify-content:center;transition:all .25s ease;}
+  .theme-toggle:hover{border-color:var(--violet);color:var(--violet);background:var(--violet-soft);}
+  .theme-toggle svg{width:18px;height:18px;}
+  .theme-toggle .icon-moon{display:none;}
+  html[data-theme="dark"] .theme-toggle .icon-sun{display:none;}
+  html[data-theme="dark"] .theme-toggle .icon-moon{display:block;}
+
+  .glass{
+    border:1px solid transparent;border-radius:var(--radius-lg);
+    background:linear-gradient(150deg,var(--glass-a),var(--glass-b)) padding-box,
+      linear-gradient(135deg,var(--glass-edge),var(--glass-edge-fade) 56%,transparent) border-box;
+    box-shadow:var(--glass-shadow);
+  }
+  
+  .flat{border:1px solid var(--tone-edge,var(--hair));border-radius:var(--radius-md);background:var(--tone,var(--card-solid));box-shadow:none;}
+  #tips{--tone:var(--tone-tips);--tone-edge:var(--tone-tips-edge);}
+  #nation{--tone:var(--tone-nation);--tone-edge:var(--tone-nation-edge);}
+  #cases{--tone:var(--tone-cases);--tone-edge:var(--tone-cases-edge);}
+  #quiz{--tone:var(--tone-quiz);--tone-edge:var(--tone-quiz-edge);}
+  .band{--tone:var(--tone-card);--tone-edge:var(--tone-card-edge);background:var(--tone-band);border:1px solid var(--tone-band-edge);border-radius:var(--radius-lg);padding:20px;}
+  #cases .flat{box-shadow:0 1px 2px rgba(40,50,44,.05),0 6px 18px rgba(40,50,44,.05);}
+  html[data-theme="dark"] #cases .flat{box-shadow:none;}
+  
+  .clickable{cursor:pointer;transition:transform .2s var(--ease-out),box-shadow .2s ease,border-color .2s ease;}
+  .clickable:hover{transform:translateY(-2px);box-shadow:var(--glass-shadow-hover);border-color:var(--violet);}
+  .clickable:focus-visible{outline:2px solid var(--violet);outline-offset:3px;}
+  .clickable[aria-expanded="true"]{border-color:var(--violet);}
+  .chev{flex-shrink:0;width:20px;height:20px;color:var(--violet-dark);transition:transform .2s ease;}
+  .clickable:hover .chev{transform:translateX(3px);}
+  .clickable[aria-expanded="true"] .chev{transform:rotate(90deg);}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+  .sec{padding:18px 0 22px;scroll-margin-top:84px;}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:6px 18px;flex-wrap:wrap;margin-bottom:6px;}
+  .sec-title{font-family:var(--font-display);font-size:clamp(1.35rem,2.2vw,1.7rem);font-weight:800;position:relative;padding-bottom:10px;}
+  .sec-title::after{content:"";position:absolute;left:0;bottom:0;width:44px;height:3px;border-radius:3px;background:linear-gradient(90deg,#276E54,rgba(104,176,125,.36));}
+  .sec-desc{color:var(--ink-soft);font-size:.92rem;margin:4px 0 14px;}
+  .src{font-size:.8rem;color:var(--slate);}
+  .src b{font-weight:700;color:var(--ink-soft);}
+  .panel{padding:22px 24px;}
+  .panel-title{font-family:var(--font-display);font-size:1.12rem;font-weight:800;margin-bottom:2px;}
+  .panel-sub{color:var(--slate);font-size:.85rem;}
+  .muted{color:var(--slate);font-size:.9rem;}
+  .num{font-variant-numeric:lining-nums tabular-nums;}
+
+  .intro{padding:28px 0 6px;}
+  .intro h1{font-family:var(--font-display);font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800;line-height:1.25;margin:12px 0 4px;}
+  .intro .subtitle{font-size:clamp(1.05rem,1.6vw,1.25rem);font-weight:700;color:#2A6F55;}
+  html[data-theme="dark"] .intro .subtitle{color:#9BD0AA;}
+  .lead{color:var(--slate);font-size:.95rem;max-width:44em;margin-top:6px;}
+  .fetched-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;}
+  .fetched{display:inline-flex;align-items:center;gap:10px;font-size:.84rem;color:var(--ink-soft);
+    background:var(--surface);border:1px solid var(--hair);border-radius:999px;padding:6px 14px 6px 12px;}
+  .fetched .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);}
+  .fetched.is-off .dot{background:var(--hair-strong);}
+  .refresh-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;border:1px solid var(--hair-strong);
+    background:var(--surface);color:var(--violet-dark);font-weight:700;font-size:.84rem;cursor:pointer;transition:border-color .2s ease,background .2s ease;}
+  .refresh-btn:hover{border-color:var(--violet);background:var(--violet-soft);}
+  .refresh-btn svg{width:16px;height:16px;}
+  .refresh-btn.is-spin svg{animation:rf-spin .8s linear infinite;}
+  @keyframes rf-spin{to{transform:rotate(360deg);}}
+  
+  .jump{display:flex;gap:8px;margin-top:14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;}
+  .jump::-webkit-scrollbar{display:none;}
+  .jump a{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:700;
+    text-decoration:none;color:var(--violet-dark);background:var(--surface);border:1px solid var(--hair-strong);cursor:pointer;transition:border-color .2s ease,background .2s ease;}
+  .jump a:hover{border-color:var(--violet);background:var(--violet-soft);}
+
+  .tip{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:center;padding:26px 28px;overflow:hidden;border-radius:var(--radius-lg);}
+  .tip-tag{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:800;color:var(--alert);background:var(--alert-soft);padding:4px 12px;border-radius:999px;}
+  .tip h2{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;line-height:1.25;margin:10px 0 6px;}
+  .tip-rank{font-size:.9rem;color:var(--ink-soft);}
+  .tip-rank b{color:var(--ink);}
+  .nw{white-space:nowrap;}
+  .verify{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--surface);border-left:4px solid var(--ok);font-weight:700;font-size:1.02rem;color:var(--ink);}
+  .verify svg{width:22px;height:22px;flex-shrink:0;color:var(--ok);margin-top:2px;}
+  .verify small{display:block;font-weight:500;font-size:.86rem;color:var(--ink-soft);margin-top:4px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:11px 20px;border-radius:12px;border:0;font-weight:800;font-size:.95rem;color:#fff;
+    background:linear-gradient(105deg,var(--button-green),var(--button-emerald));box-shadow:0 8px 20px rgba(20,30,24,0.18);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,30,24,.24);}
+  .btn svg{width:18px;height:18px;transition:transform .2s ease;}
+  .btn[aria-expanded="true"] svg{transform:rotate(90deg);}
+  .btn-ghost{background:var(--surface);color:var(--violet-dark);border:1px solid var(--hair-strong);box-shadow:none;}
+  .btn-ghost:hover{border-color:var(--violet);box-shadow:none;}
+  .method{margin-top:12px;padding:14px 16px;border-left:3px solid var(--violet);background:var(--surface);border-radius:0 12px 12px 0;font-size:.94rem;color:var(--ink-soft);}
+  .tip-art{width:150px;height:auto;justify-self:end;opacity:.95;filter:drop-shadow(0 10px 18px rgba(30,60,40,.18));}
+
+  .nation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px;align-items:stretch;}
+  .nation-left{display:flex;flex-direction:column;gap:14px;}
+  .stat-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .stat{padding:16px 18px 14px;display:flex;flex-direction:column;gap:2px;min-width:0;}
+  .stat-label{font-size:.88rem;font-weight:700;color:var(--ink-soft);}
+  .stat-value{font-family:var(--font-display);font-size:clamp(1.45rem,2.4vw,2rem);font-weight:800;line-height:1.2;white-space:nowrap;}
+  .stat-value small{font-family:var(--font-body);font-size:.85rem;font-weight:700;color:var(--slate);margin-left:4px;}
+  .top5{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:2px;}
+  .top5 li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;column-gap:10px;row-gap:4px;align-items:center;font-size:.92rem;padding:6px 8px;margin:0 -8px;border-radius:10px;transition:background .15s ease;}
+  .top5 .no{width:24px;height:24px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:.78rem;background:var(--surface);color:var(--slate);grid-row:1/3;}
+  .top5 .nm{font-weight:700;overflow-wrap:anywhere;}
+  .top5 .ct{font-weight:800;white-space:nowrap;}
+  .top5 .ct small{font-weight:600;color:var(--slate);margin-left:2px;}
+  .top5 .bar{grid-column:2/4;height:5px;border-radius:5px;background:var(--bar-track);overflow:hidden;}
+  .top5 .bar span{display:block;height:100%;border-radius:5px;background:var(--nation-line);}
+
+  .chart-box{position:relative;}
+  .chart{width:100%;height:auto;display:block;margin-top:10px;overflow:visible;touch-action:pan-y;border-radius:8px;}
+  .chart:focus{outline:none;}
+  .chart:focus-visible{outline:2px solid var(--violet);outline-offset:4px;}
+  .chart .grid{stroke:var(--hair-strong);stroke-width:1;opacity:.7;}
+  .chart .axis{fill:var(--slate);font-size:11px;font-family:var(--font-body);}
+  .chart .ln{fill:none;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;pointer-events:none;}
+  .chart .area{stroke:none;pointer-events:none;}
+  .chart .ln.high,.chart .dot.high{stroke:var(--alert);}
+  .chart .ln.medium,.chart .dot.medium{stroke:var(--warn);}
+  .chart .ln.low,.chart .dot.low{stroke:var(--violet);}
+  .chart .ln.cases,.chart .dot.cases{stroke:var(--nation-line);}
+  .chart .area.cases{fill:var(--nation-line);opacity:.10;}
+  .chart .hit{fill:transparent;cursor:crosshair;}
+  .chart .xh{stroke:var(--ink-soft);stroke-width:1;stroke-dasharray:3 3;opacity:0;pointer-events:none;}
+  .chart .dot{fill:var(--tone,#fff);stroke-width:2.5;opacity:0;pointer-events:none;}
+  .chart.is-hover .xh,.chart.is-hover .dot{opacity:1;}
+  .chart-hint{font-size:.78rem;color:var(--slate);margin-top:4px;}
+  .chart-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px;font-size:.84rem;color:var(--ink-soft);list-style:none;}
+  .chart-legend li{display:inline-flex;align-items:center;gap:6px;}
+  .chart-legend i{width:14px;height:4px;border-radius:2px;display:inline-block;}
+  .chart-legend .high i{background:var(--alert);} .chart-legend .medium i{background:var(--warn);} .chart-legend .low i{background:var(--violet);}
+
+  .tt{position:fixed;left:0;top:0;z-index:90;pointer-events:none;visibility:hidden;opacity:0;transition:opacity .12s ease;
+    background:var(--tt-bg);color:var(--tt-ink);border-radius:10px;padding:8px 12px;font-size:.84rem;line-height:1.5;max-width:260px;
+    box-shadow:0 10px 26px rgba(0,0,0,.22);font-variant-numeric:lining-nums tabular-nums;}
+  .tt.on{visibility:visible;opacity:1;}
+  .tt-head{font-weight:800;margin-bottom:2px;}
+  .tt-row{display:flex;align-items:center;gap:7px;white-space:nowrap;}
+  .tt-row.sub{color:var(--tt-sub);}
+  .tt-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0;}
+  .tt-dot.high{background:var(--alert);} .tt-dot.medium{background:var(--warn);} .tt-dot.low{background:var(--violet);} .tt-dot.cases{background:var(--nation-line);}
+
+  .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+  .case{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;text-align:left;width:100%;min-width:0;}
+  .case-ic{width:40px;height:40px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:var(--bar-track);color:var(--ink-soft);}
+  .case-ic svg{width:20px;height:20px;}
+  .case-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;}
+  .case-title{font-weight:800;font-size:1.02rem;overflow-wrap:anywhere;}
+  .case-url{font-family:var(--font-mono);font-size:.88rem;color:var(--ink);overflow-wrap:anywhere;word-break:break-all;user-select:all;}
+  .case-meta{font-size:.82rem;color:var(--slate);}
+  .case-verify{font-size:.86rem;color:var(--ink-soft);}
+  .src a,.case-meta a,.url-meta a{color:var(--violet-dark);font-weight:700;text-decoration:underline;text-underline-offset:2px;}
+  .src a:hover,.case-meta a:hover,.url-meta a:hover{color:var(--violet);}
+  .src-list{margin-top:8px;}
+  .detail{margin-top:14px;padding:20px 22px;}
+  .detail h3{font-size:1.05rem;font-weight:800;}
+  .detail .official{margin-top:6px;font-size:.88rem;color:var(--ink-soft);}
+  .detail .official b{font-family:var(--font-mono);font-weight:600;color:var(--ok);}
+  .url-list{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:8px;}
+  .url-list li{padding:10px 12px;border-radius:12px;background:var(--bar-track);}
+  .url-text{font-family:var(--font-mono);font-size:.86rem;overflow-wrap:anywhere;word-break:break-all;user-select:all;}
+  .url-meta{font-size:.76rem;color:var(--slate);margin-top:3px;}
+  .note{font-size:.8rem;color:var(--slate);margin-top:10px;}
+  .brand-rank{margin-top:16px;padding:20px 22px;}
+  .brand-rows{list-style:none;margin-top:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;}
+  .brand-row{display:grid;grid-template-columns:minmax(0,1fr) auto 20px;align-items:center;gap:6px 12px;padding:9px 12px;border-radius:12px;border:1px solid transparent;width:100%;background:none;font:inherit;color:inherit;text-align:left;}
+  .brand-row:hover,.brand-row.is-hot{background:var(--alert-soft);transform:none;box-shadow:none;}
+  .brand-row .nm{font-weight:700;overflow-wrap:anywhere;}
+  .brand-row .ct{font-weight:800;white-space:nowrap;}
+  .brand-row .ct small{font-weight:600;color:var(--slate);margin-left:2px;}
+  .brand-row .bar{grid-column:1/3;height:6px;border-radius:6px;background:var(--bar-track);overflow:hidden;}
+  .brand-row .bar span{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--alert),rgba(160,91,78,.45));}
+
+  .quiz{padding:22px 24px;border-radius:var(--radius-lg);}
+  .bubble{position:relative;margin-top:4px;padding:14px 16px;border-radius:16px 16px 16px 4px;background:var(--surface);border:1px solid var(--tone-edge);font-size:1rem;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;}
+  .quiz-q{margin-top:12px;font-weight:800;}
+  .quiz-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;}
+  .choice{padding:10px 20px;border-radius:999px;border:1.5px solid var(--hair-strong);background:var(--surface);color:var(--ink);font-weight:800;cursor:pointer;transition:border-color .2s ease,background .2s ease;}
+  .choice:hover{border-color:var(--violet);background:var(--violet-soft);}
+  .choice[disabled]{cursor:default;opacity:.6;}
+  .choice.is-picked{opacity:1;border-color:var(--violet-dark);background:var(--violet-soft);}
+  .result{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--surface);border-left:4px solid var(--violet);}
+  .result b{font-size:1.02rem;}
+  .result ul{margin:8px 0 0 1.1em;font-size:.92rem;color:var(--ink-soft);}
+
+  .range-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:16px;}
+  .range-menu{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:999px;background:var(--surface);border:1px solid var(--tone-card-edge);}
+  .range-menu button{border:0;background:none;padding:7px 14px;border-radius:999px;font-weight:700;font-size:.86rem;color:var(--violet-dark);cursor:pointer;transition:background .2s ease;}
+  .range-menu button:hover{background:var(--violet-soft);}
+  .range-menu button[aria-pressed="true"]{background:var(--button-green);color:#fff;}
+  .custom{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.88rem;}
+  .custom input{font:inherit;padding:6px 10px;border-radius:10px;border:1px solid var(--hair-strong);background:var(--surface);color:var(--ink);}
+  .custom .btn{margin-top:0;padding:7px 16px;font-size:.86rem;}
+  .custom-err{color:var(--alert);font-size:.84rem;width:100%;}
+  .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+  .kpi{padding:16px 18px 14px;display:flex;flex-direction:column;gap:2px;}
+  .kpi-label{font-size:.9rem;font-weight:700;color:var(--ink-soft);}
+  .kpi-value{font-family:var(--font-display);font-size:clamp(1.7rem,2.6vw,2.2rem);font-weight:800;line-height:1.15;}
+  .kpi.is-alert .kpi-value{color:var(--alert);}
+  .board{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-top:14px;align-items:stretch;}
+  .rank-list{list-style:none;margin-top:8px;}
+  .rank-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:6px;padding:9px 8px;margin:0 -8px;border-radius:10px;border-bottom:1px solid var(--hair);transition:background .15s ease;}
+  .rank-row:last-of-type{border-bottom-color:transparent;}
+  .rank-row.is-hot,.top5 li.is-hot{background:var(--violet-soft);}
+  .rank-row:focus-visible,.top5 li:focus-visible,.legend li:focus-visible{outline:2px solid var(--violet);outline-offset:1px;}
+  .rank-no{grid-row:1/3;width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-weight:600;font-size:.8rem;color:var(--slate);background:var(--bar-track);}
+  .rank-row:nth-child(-n+3) .rank-no{background:linear-gradient(140deg,var(--button-green),var(--button-emerald));color:#fff;}
+  .rank-name{font-weight:700;font-size:.95rem;overflow-wrap:anywhere;}
+  .rank-count{font-weight:800;text-align:right;white-space:nowrap;}
+  .rank-count small{font-weight:600;color:var(--slate);font-size:.78rem;margin-left:2px;}
+  .rank-track{display:block;grid-column:2/4;height:7px;border-radius:7px;background:var(--bar-track);overflow:hidden;}
+  .rank-fill{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,var(--button-green),#6FAE8C);}
+  .more-btn{margin-top:8px;border:0;background:none;color:var(--violet-dark);font-weight:800;font-size:.88rem;padding:6px 2px;display:inline-flex;align-items:center;gap:4px;}
+  .more-btn:hover{text-decoration:underline;}
+  .more-btn svg{width:16px;height:16px;transition:transform .2s ease;}
+  .more-btn[aria-expanded="true"] svg{transform:rotate(180deg);}
+  #mix{display:flex;flex-direction:column;}
+  .donut-wrap{flex:1;display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;align-items:center;margin-top:14px;}
+  .donut{position:relative;width:160px;height:160px;}
+  .donut svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible;}
+  .donut circle{fill:none;stroke-width:16;}
+  .donut .bg{stroke:var(--bar-track);}
+  .donut .seg{cursor:pointer;transition:stroke-width .15s ease,opacity .15s ease;}
+  .donut .seg.high{stroke:var(--alert);} .donut .seg.mid{stroke:var(--warn);} .donut .seg.low{stroke:var(--violet);}
+  .donut.has-hot .seg{opacity:.3;}
+  .donut.has-hot .seg.is-hot{opacity:1;stroke-width:21;}
+  .donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:0 26px;}
+  .donut-center b{font-family:var(--font-display);font-size:1.45rem;font-weight:800;line-height:1.1;}
+  .donut-center span{font-size:.74rem;color:var(--slate);line-height:1.3;}
+  .legend{list-style:none;display:flex;flex-direction:column;gap:4px;}
+  .legend li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:.9rem;padding:7px 8px;border-radius:10px;cursor:default;transition:background .15s ease;}
+  .legend li.is-hot{background:var(--violet-soft);}
+  .legend i{width:12px;height:12px;border-radius:4px;}
+  .legend .high i{background:var(--alert);} .legend .mid i{background:var(--warn);} .legend .low i{background:var(--violet);}
+  .legend span{color:var(--ink-soft);font-weight:600;}
+  .legend b{white-space:nowrap;}
+  .legend b small{font-weight:600;color:var(--slate);margin-left:4px;}
+  .trend{margin-top:14px;}
+  .loading{color:var(--slate);font-size:.9rem;padding:6px 0;}
+
+  footer{margin-top:40px;}
+  .footer-wave{display:block;width:100%;height:60px;fill:#2F5B3B;}
+  .footer-band{background:#2F5B3B;color:#E8F0E2;padding:10px 0 26px;}
+  .footer-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-bottom:18px;border-bottom:1px solid rgba(232,240,226,.18);}
+  .footer-brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:700;}
+  .footer-brand .brand-mark{width:42px;height:42px;}
+  .footer-name{font-size:1.35rem;color:#fff;}
+  .footer-slogan{padding-left:14px;border-left:1px solid rgba(232,240,226,.45);font-size:.95rem;font-weight:500;color:#E8F0E2;}
+  .footer-nav{display:flex;gap:28px;flex-wrap:wrap;}
+  .footer-nav a{color:#fff;text-decoration:none;font-weight:600;}
+  .footer-nav a:hover{text-decoration:underline;}
+  .feedback-cta{display:inline-flex;align-items:center;gap:8px;padding:12px 18px 12px 22px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;
+    color:#22452D;background:#F3D873;box-shadow:0 10px 24px -12px rgba(0,0,0,.5);transition:transform .2s ease,box-shadow .2s ease;}
+  .feedback-cta svg{width:20px;height:20px;transition:transform .25s var(--ease-out);}
+  .feedback-cta:hover{transform:translateY(-2px);}
+  .feedback-cta:hover svg{transform:translateX(4px);}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:16px;font-size:.82rem;color:rgba(232,240,226,.8);}
+  .footer-bottom a{color:inherit;}
+  .footer-contact{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+  .footer-icon-link{display:inline-flex;align-items:center;gap:7px;font-size:0.84rem;font-weight:600;color:rgba(232,240,226,.85);text-decoration:none;transition:color .2s ease;}
+  .footer-icon-link svg{width:17px;height:17px;flex-shrink:0;}
+  .footer-icon-link:hover{color:#fff;}
+
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  }
+
+  @media(max-width:1080px){
+    .nation{grid-template-columns:1fr;}
+    .board{grid-template-columns:1fr;}
+    .brand-rows{grid-template-columns:1fr;}
+  }
+  @media(max-width:760px){
+    .wrap{padding:0 16px;}
+    .topbar-inner{padding:12px 16px;}
+    .nav-links{display:none;}
+    .intro{padding:16px 0 2px;}
+    .intro h1{margin:8px 0 2px;}
+    .lead{font-size:.88rem;}
+    .fetched-row{margin-top:8px;}
+    .jump{margin-top:10px;}
+    .sec{padding:12px 0 16px;}
+    .sec-desc{font-size:.88rem;margin-bottom:10px;}
+    .tip{grid-template-columns:1fr;padding:18px 18px;gap:10px;}
+    .tip h2{font-size:1.5rem;margin:8px 0 4px;padding-right:64px;}
+    .tip-rank{padding-right:64px;}
+    .tip-art{position:absolute;top:14px;right:12px;width:62px;}
+    .verify{font-size:.96rem;padding:10px 12px;margin-top:10px;}
+    .btn{margin-top:10px;}
+    .panel{padding:18px 16px;}
+    .band{padding:14px 12px;}
+    .cases{grid-template-columns:1fr;}
+    .kpis{grid-template-columns:1fr 1fr;}
+    .kpi[data-field="active_blacklist_count"]{grid-column:1 / -1;}
+    .donut-wrap{grid-template-columns:120px minmax(0,1fr);gap:14px;}
+    .donut{width:120px;height:120px;}
+    .donut-center{padding:0 18px;}
+    .donut-center b{font-size:1.2rem;}
+    .footer-slogan{border-left:none;padding-left:0;flex-basis:100%;}
+    .footer-brand{flex-wrap:wrap;}
+    .footer-nav{gap:18px;}
+    .footer-top.wrap{padding-bottom:22px;}
+  }
+  @media(max-width:520px){
+    .footer-contact{gap:14px;}
+    .footer-icon-link span{display:none;}
+    .stat-pair{grid-template-columns:1fr 1fr;gap:10px;}
+    .stat{padding:14px 12px;}
+    .stat-value{font-size:1.45rem;}
+  }
+  @media(max-width:360px){
+    .kpis{grid-template-columns:1fr;}
+    .nav-cta{padding:10px 14px;}
+    .stat-value{font-size:1.25rem;}
+  }
+  [hidden]{display:none !important;}
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand" aria-label="回詐不倒首頁">
+      <span class="brand-mark"><img src="img/byescam-avatar.jpg" alt="" width="48" height="48"></span>
+      <span>詐不倒</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#assist">防護功能</a>
+      <a href="index.html#download">開始使用</a>
+      <a href="index.html#faq">常見問題</a>
+      <a href="dashboard.html" aria-current="page">防詐情報站</a>
+    </div>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle-btn" type="button" aria-label="切換明亮／暗黑模式">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8L6 18M18 6l1.8-1.8"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.7A8.5 8.5 0 1 1 9.3 3.5a7 7 0 0 0 11.2 11.2z"></path></svg>
+      </button>
+      <a href="index.html#download" class="nav-cta">開始使用</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="intro">
+    <div class="wrap">
+      <h1>防詐情報站</h1>
+      <p class="subtitle"><span data-rl>近 30 天</span>常見的可疑手法</p>
+      <p class="lead">整理詐不倒的查證結果、165 全國案件與最近發現的仿冒網址</p>
+      <div class="fetched-row">
+        <p class="fetched is-off" id="status" role="status"><span class="dot" aria-hidden="true"></span><span id="status-text">正在讀取資料…</span></p>
+        <button type="button" class="refresh-btn" id="refresh-btn" aria-label="重新讀取最新資料"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>重新整理</button>
+      </div>
+      <nav class="jump" aria-label="跳到這個網頁的區塊">
+        <a href="#tips">最新提醒</a>
+        <a href="#nation">全國案件</a>
+        <a href="#cases">仿冒案例</a>
+        <a href="#quiz">自我檢查</a>
+        <a href="#stats">查證統計</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="sec" id="tips" aria-labelledby="tip-title">
+    <div class="wrap">
+      <div class="tip flat" id="tip-card">
+        <div>
+          <span class="tip-tag">近期防詐提醒</span>
+          <h2 id="tip-title">正在讀取…</h2>
+          <p class="tip-rank" id="tip-rank"></p>
+          <div class="verify" id="tip-verify" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+            <div><span id="tip-verify-text"></span><small id="tip-verify-detail"></small></div>
+          </div>
+          <button type="button" class="btn" id="tip-more" aria-expanded="false" aria-controls="tip-method" hidden>查看辨識重點<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <p class="method" id="tip-method" hidden></p>
+        </div>
+        <img class="tip-art" src="img/mascot-shield.webp" alt="" width="387" height="420">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="nation" aria-labelledby="nation-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="nation-title">近期案件概況</h2>
+        <span class="src" id="nation-src">來源：<a href="https://165dashboard.tw/" target="_blank" rel="noopener">165 打詐儀錶板</a></span>
+      </div>
+      <p class="sec-desc">全國每日受理的詐騙案件數與財損金額</p>
+      <p class="loading" id="nation-loading">正在讀取…</p>
+      <div class="nation" id="nation-body" hidden>
+        <div class="nation-left">
+          <div class="stat-pair">
+            <div class="stat flat"><span class="stat-label">受理件數</span><span class="stat-value num" id="n-cases"></span></div>
+            <div class="stat flat"><span class="stat-label">財損金額</span><span class="stat-value num" id="n-losses"></span></div>
+          </div>
+          <div class="panel flat">
+            <h3 class="panel-title" id="n-top5-title">最新公布的前五名手法</h3>
+            <ol class="top5" id="n-top5"></ol>
+          </div>
+        </div>
+        <div class="panel flat">
+          <h3 class="panel-title">全國每日受理件數</h3>
+          <div class="chart-box" id="n-chart"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="cases-title">最近發現的仿冒案例</h2>
+        <span class="src" id="cases-src">來源：正在讀取…</span>
+      </div>
+      <p class="sec-desc">冒用知名品牌的詐騙網址，每個品牌列出最新收錄的一筆</p>
+      <p class="loading" id="cases-loading">正在讀取…</p>
+      <div class="cases" id="case-cards"></div>
+      <div class="detail flat" id="case-detail" hidden aria-live="polite"></div>
+      <div class="brand-rank flat" id="brand-rank" hidden>
+        <h3 class="panel-title">遭仿冒品牌排行</h3>
+        <p class="panel-sub" id="brand-rank-sub"></p>
+        <ol class="brand-rows" id="brand-rows"></ol>
+        <p class="src src-list" id="brand-rank-src"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="quiz" aria-labelledby="quiz-title">
+    <div class="wrap">
+      <div class="sec-head"><h2 class="sec-title" id="quiz-title">真假情境小練習</h2></div>
+      <p class="sec-desc">閱讀下面這則訊息，判斷它是真實通知還是詐騙</p>
+      <div class="quiz flat" id="quiz-card">
+        <p class="loading" id="quiz-loading">正在抽題…</p>
+        <div id="quiz-body" hidden>
+          <div class="bubble" id="quiz-content"></div>
+          <p class="quiz-q">這比較可能是真實通知還是詐騙訊息？</p>
+          <div class="quiz-btns">
+            <button type="button" class="choice" data-pick="real">真實通知</button>
+            <button type="button" class="choice" data-pick="scam">詐騙訊息</button>
+          </div>
+          <div class="result" id="quiz-result" hidden aria-live="polite"></div>
+          <p class="note" id="quiz-src"></p>
+          <button type="button" class="btn btn-ghost" id="quiz-next" hidden>換一題</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="stats" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="stats-title">詐不倒查證統計</h2>
+        <span class="src" id="stats-src">來源：<b>詐不倒使用者查證</b></span>
+      </div>
+      <p class="sec-desc">使用者送出訊息、網址或圖片後，詐不倒的判讀結果</p>
+      <div class="band">
+      <div class="range-bar">
+        <div class="range-menu" role="group" aria-label="時間區段" id="range-menu">
+          <button type="button" data-range="24h" aria-pressed="false">24 小時</button>
+          <button type="button" data-range="7d" aria-pressed="false">7 天</button>
+          <button type="button" data-range="30d" aria-pressed="true">30 天</button>
+          <button type="button" data-range="90d" aria-pressed="false">3 個月</button>
+          <button type="button" data-range="180d" aria-pressed="false">半年</button>
+          <button type="button" data-range="custom" aria-pressed="false">自訂</button>
+        </div>
+        <form class="custom" id="custom-form" hidden>
+          <label>從 <input type="date" id="custom-from" required></label>
+          <label>到 <input type="date" id="custom-to" required></label>
+          <button type="submit" class="btn">套用</button>
+          <span class="custom-err" id="custom-err" hidden></span>
+        </form>
+      </div>
+
+      <p class="loading" id="stats-loading">正在讀取…</p>
+      <div id="stats-body" hidden>
+        <div class="kpis">
+          <div class="kpi flat" data-field="total_analyses">
+            <span class="kpi-label"><span data-rl>近 30 天</span>查證次數</span>
+            <span class="kpi-value num"></span>
+          </div>
+          <div class="kpi flat is-alert" data-field="high_risk_count">
+            <span class="kpi-label"><span data-rl>近 30 天</span>高度可疑</span>
+            <span class="kpi-value num"></span>
+          </div>
+          <div class="kpi flat" data-field="guardian_notifications_count" hidden data-keep-hidden>
+            <span class="kpi-label">累計通知守護人次數</span>
+            <span class="kpi-value num"></span>
+          </div>
+          <div class="kpi flat" data-field="active_blacklist_count">
+            <span class="kpi-label">已收錄詐騙網址</span>
+            <span class="kpi-value num"></span>
+          </div>
+        </div>
+
+        <div class="board">
+          <div class="panel flat" id="ranking">
+            <h3 class="panel-title"><span data-rl>近 30 天</span>可疑手法排行</h3>
+            <p class="panel-sub">判讀為高度可疑或有可疑特徵的內容，依手法統計</p>
+            <ol class="rank-list" id="ranking-rows"></ol>
+            <button type="button" class="more-btn" id="ranking-more" aria-expanded="false" aria-controls="ranking-rows" hidden><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p class="muted" id="ranking-empty" hidden>這個區段沒有判讀為可疑的內容</p>
+          </div>
+          <div class="panel flat" id="mix">
+            <h3 class="panel-title"><span data-rl>近 30 天</span>判讀結果分布</h3>
+            <p class="panel-sub">各風險等級占全部判讀的比例</p>
+            <div class="donut-wrap" id="mix-body">
+              <div class="donut">
+                <svg viewBox="0 0 160 160" aria-hidden="true">
+                  <circle class="bg" cx="80" cy="80" r="64"/>
+                  <circle class="seg high" data-k="high" cx="80" cy="80" r="64"/>
+                  <circle class="seg mid" data-k="mid" cx="80" cy="80" r="64"/>
+                  <circle class="seg low" data-k="low" cx="80" cy="80" r="64"/>
+                </svg>
+                <div class="donut-center"><b class="num" id="mix-total"></b><span id="mix-center-label">次判讀</span></div>
+              </div>
+              <ul class="legend" id="mix-legend">
+                <li class="high" data-k="high" tabindex="0"><i></i><span>高度可疑</span><b class="num" data-key="high_risk_count"></b></li>
+                <li class="mid" data-k="mid" tabindex="0"><i></i><span>有可疑特徵</span><b class="num" data-key="medium_risk_count"></b></li>
+                <li class="low" data-k="low" tabindex="0"><i></i><span>未見明顯詐騙特徵</span><b class="num" data-key="low_risk_count"></b></li>
+              </ul>
+            </div>
+            <p class="muted" id="mix-empty" hidden>這個區段沒有判讀紀錄</p>
+          </div>
+        </div>
+
+        <div class="panel flat trend" id="trend">
+          <h3 class="panel-title"><span data-rl>近 30 天</span>風險等級趨勢</h3>
+          <p class="panel-sub" id="trend-sub">每天各風險等級的判讀次數</p>
+          <div class="chart-box" id="trend-chart"></div>
+          <ul class="chart-legend" id="trend-legend"></ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="panel glass" id="empty" hidden style="text-align:center;margin:10px 0 30px">
+      <h2 class="panel-title">目前讀不到統計資料</h2>
+      <p class="muted">請稍後再打開這個網頁</p>
+    </section>
+  </div>
+</main>
+
+<div class="tt" id="tt" aria-hidden="true"></div>
+<p class="sr-only" id="sr-live" aria-live="polite"></p>
+
+<footer>
+  <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52 C 240 8 460 8 720 40 C 980 72 1200 70 1440 30 L1440 80 L0 80 Z"/></svg>
+  <div class="footer-band">
+    <div class="wrap footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark"><img src="img/byescam-avatar.jpg" alt="詐不倒 logo" width="42" height="42"></span>
+        <span class="footer-name">詐不倒</span>
+        <span class="footer-slogan">即時提醒・及早防詐・守護你與家人</span>
+      </div>
+      <nav class="footer-nav" aria-label="頁尾連結">
+        <a href="index.html#assist">防護功能</a>
+        <a href="index.html#download">開始使用</a>
+        <a href="index.html#faq">常見問題</a>
+        <a href="dashboard.html" aria-current="page">防詐情報站</a>
+      </nav>
+      <a class="feedback-cta" href="https://ip-135-156.nutc.edu.tw/feedback">意見回饋<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 詐不倒 Bye-Scam｜<a href="privacy.html">隱私權政策</a>｜<a href="privacy.html#terms-0">服務條款</a></span>
+      <span class="footer-contact">
+        <a class="footer-icon-link" href="mailto:zhabudao@gmail.com" aria-label="聯絡我們：寄送 Email 到 zhabudao@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+          <span>zhabudao@gmail.com</span>
+        </a>
+        <a class="footer-icon-link" href="https://instagram.com/zhabudao2026" target="_blank" rel="noopener" aria-label="追蹤我們的 Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1"></circle></svg>
+          <span>@zhabudao2026</span>
+        </a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  
+  document.getElementById('theme-toggle-btn').addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try{ localStorage.setItem('theme', next); }catch(e){}
+  });
+
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = function(n){ return new Intl.NumberFormat('zh-TW').format(n); };
+  var fmt1 = function(n){ return new Intl.NumberFormat('zh-TW', {maximumFractionDigits:1}).format(n); };
+  var pct = function(n, total){ return total > 0 ? Math.round(n / total * 100) : 0; };
+  var isCount = function(n){ return typeof n === 'number' && Number.isFinite(n) && n >= 0; };
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function sv(tag, attrs){ var e = document.createElementNS(SVGNS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function getJSON(url){
+    return fetch(url, {cache:'no-store'}).then(function(r){
+      return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok) { var e = new Error(j.error || ('http ' + r.status)); e.status = r.status; throw e; } return j; });
+    });
+  }
+  function shortDay(s){ var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || '')); return m ? (+m[2]) + '/' + (+m[3]) : ''; }
+  function shortTime(s){ s = String(s || ''); return s.length >= 16 ? shortDay(s) + ' ' + s.slice(11, 16) : shortDay(s); }
+  
+  var SRC = {
+    dash165:{name:'165 打詐儀錶板', url:'https://165dashboard.tw/'},
+    npa_165:{name:'內政部 165', url:'https://165.npa.gov.tw/'},
+    moda:{name:'數位產業署', url:'https://moda.gov.tw/ADI/'},
+    openphish:{name:'OpenPhish', url:'https://openphish.com/'},
+    phishing_army:{name:'Phishing Army', url:'https://phishing.army/'},
+    urlhaus:{name:'URLhaus', url:'https://urlhaus.abuse.ch/'},
+    threatfox:{name:'ThreatFox', url:'https://threatfox.abuse.ch/'},
+    auto_found:{name:'詐不倒自動發現'}
+  };
+  function srcNode(code, fallback){
+    var s = SRC[code] || {name:fallback || code};
+    if (!s.url) return el('b', null, s.name);
+    var a = el('a', null, s.name); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; return a;
+  }
+  
+  function setSrc(id, name, tail){ var b = $(id); b.textContent = '來源：'; b.append(typeof name === 'string' ? el('b', null, name) : name); if (tail) b.append('・' + tail); }
+
+  var tt = $('tt'), live = $('sr-live'), hot = null;
+  function tipShow(lines, x, y){
+    tt.textContent = '';
+    lines.forEach(function(l, i){
+      var row = el('div', i === 0 ? 'tt-head' : ('tt-row' + (l.sub ? ' sub' : '')));
+      if (l.dot) row.append(el('i', 'tt-dot ' + l.dot));
+      row.append(l.text); tt.append(row);
+    });
+    tt.classList.add('on');
+    var r = tt.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var left = x + 14, top = y - r.height - 12;
+    if (left + r.width > vw - 8) left = x - r.width - 14;
+    if (left < 8) left = Math.max(8, Math.min(vw - r.width - 8, x - r.width / 2));
+    if (top < 8) top = y + 18;
+    if (top + r.height > vh - 8) top = vh - r.height - 8;
+    tt.style.transform = 'translate(' + Math.round(left) + 'px,' + Math.round(top) + 'px)';
+  }
+  function tipHide(){ tt.classList.remove('on'); if (hot && hot.off) hot.off(); hot = null; }
+  function say(lines){ live.textContent = lines.map(function(l){ return l.text; }).join('，'); }
+  
+  function attachTip(node, fn, onHot){
+    function on(){ if (hot && hot.node !== node) tipHide(); node.classList.add('is-hot'); if (onHot) onHot(true); hot = {node:node, move:function(x, y){ tipShow(fn(), x, y); }, off:function(){ node.classList.remove('is-hot'); if (onHot) onHot(false); }}; }
+    node.addEventListener('pointerenter', function(e){ on(); tipShow(fn(), e.clientX, e.clientY); });
+    node.addEventListener('pointermove', function(e){ if (hot && hot.node === node) tipShow(fn(), e.clientX, e.clientY); });
+    node.addEventListener('pointerleave', function(e){ if (e.pointerType !== 'touch' && hot && hot.node === node) tipHide(); });
+    node.addEventListener('focus', function(){ on(); var r = node.getBoundingClientRect(), L = fn(); tipShow(L, r.left + Math.min(r.width / 2, 160), r.top); say(L); });
+    node.addEventListener('blur', function(){ if (hot && hot.node === node) tipHide(); });
+  }
+  
+  document.addEventListener('pointerdown', function(e){ if (hot && !hot.node.contains(e.target)) tipHide(); }, true);
+  
+  var lastPt = null;
+  document.addEventListener('pointermove', function(e){ lastPt = {x:e.clientX, y:e.clientY, type:e.pointerType}; }, {capture:true, passive:true});
+  window.addEventListener('scroll', function(){
+    if (!hot || document.activeElement === hot.node) return;
+    if (lastPt && lastPt.type === 'mouse') {
+      var t = document.elementFromPoint(lastPt.x, lastPt.y);
+      if (t && hot.node.contains(t)) { hot.move(lastPt.x, lastPt.y); return; }
+    }
+    tipHide();
+  }, {passive:true});
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && hot) tipHide(); });
+
+  var state = {range:'30d', from:'', to:''};
+  function qs(){
+    var q = 'range=' + encodeURIComponent(state.range);
+    if (state.range === 'custom') q += '&from=' + state.from + '&to=' + state.to;
+    return q;
+  }
+  function labelOf(d){
+    var L = {'24h':'近 24 小時','7d':'近 7 天','30d':'近 30 天','90d':'近 3 個月','180d':'近半年'};
+    if (d && d.range_label) return d.range === 'custom' ? d.range_label + ' ' : d.range_label;
+    return L[state.range] || '';
+  }
+  function setRangeLabels(text){ document.querySelectorAll('[data-rl]').forEach(function(e){ e.textContent = text; }); }
+
+  function lineChart(box, labels, series, opts){
+    box._args = [labels, series, opts];   
+    box.textContent = '';
+    var n = labels.length;
+    if (n < 2) { box.append(el('p', 'muted', '這個區段的資料點不夠畫成趨勢')); return; }
+    var W = Math.max(300, Math.min(1000, Math.round(box.clientWidth || 720))), H = W < 520 ? 200 : 230, L = 40, R = 14, T = 14, B = 26;
+    var max = 0;
+    series.forEach(function(s){ s.values.forEach(function(v){ if (v > max) max = v; }); });
+    if (max <= 0) max = 1;
+    var svg = sv('svg', {viewBox:'0 0 ' + W + ' ' + H, 'class':'chart', role:'img', tabindex:'0',
+      'aria-label':(opts.aria || '') + '，共 ' + n + ' 個資料點，可用左右方向鍵查看每一點的數值'});
+    var x = function(i){ return L + (W - L - R) * i / (n - 1); };
+    var y = function(v){ return T + (H - T - B) * (1 - v / max); };
+    [0, 0.5, 1].forEach(function(f){
+      var v = Math.round(max * f), yy = y(v);
+      svg.append(sv('line', {x1:L, x2:W - R, y1:yy, y2:yy, 'class':'grid'}));
+      var t = sv('text', {x:L - 6, y:yy + 4, 'text-anchor':'end', 'class':'axis'}); t.textContent = fmt(v); svg.append(t);
+    });
+    var ticks = W >= 640 ? 5 : 3, idx = [];
+    for (var k = 0; k < ticks; k++) idx.push(Math.round((n - 1) * k / (ticks - 1)));
+    idx.forEach(function(i, k){
+      var t = sv('text', {x:x(i), y:H - 6, 'class':'axis', 'text-anchor':k === 0 ? 'start' : (k === ticks - 1 ? 'end' : 'middle')});
+      t.textContent = labels[i]; svg.append(t);
+    });
+    series.forEach(function(s){
+      var pts = s.values.map(function(v, i){ return x(i).toFixed(1) + ',' + y(v).toFixed(1); });
+      if (opts.area) svg.append(sv('polygon', {'class':'area ' + s.cls, points:x(0).toFixed(1) + ',' + y(0) + ' ' + pts.join(' ') + ' ' + x(n - 1).toFixed(1) + ',' + y(0)}));
+      svg.append(sv('polyline', {'class':'ln ' + s.cls, points:pts.join(' ')}));
+    });
+    var xh = sv('line', {'class':'xh', y1:T, y2:H - B, x1:L, x2:L});
+    var dots = series.map(function(s){ return sv('circle', {'class':'dot ' + s.cls, r:4.5, cx:L, cy:T}); });
+    var hit = sv('rect', {'class':'hit', x:L - 8, y:0, width:W - L - R + 16, height:H - B + 4});
+    svg.append(xh); dots.forEach(function(d){ svg.append(d); }); svg.append(hit);
+    box.append(svg);
+
+    var cur = -1, full = opts.full || labels, unit = opts.unit || '';
+    function linesAt(i){
+      var out = [{text:full[i]}];
+      series.forEach(function(s){ out.push({text:s.name + '　' + fmt(s.values[i]) + ' ' + unit, dot:s.cls}); });
+      if (opts.total) out.push({text:'合計　' + fmt(series.reduce(function(a, s){ return a + s.values[i]; }, 0)) + ' ' + unit, sub:true});
+      return out;
+    }
+    function show(i, viaKey){
+      cur = Math.max(0, Math.min(n - 1, i));
+      xh.setAttribute('x1', x(cur)); xh.setAttribute('x2', x(cur));
+      var top = H;
+      series.forEach(function(s, j){ var yy = y(s.values[cur]); dots[j].setAttribute('cx', x(cur)); dots[j].setAttribute('cy', yy); if (yy < top) top = yy; });
+      svg.classList.add('is-hover');
+      if (hot && hot.node !== svg) tipHide();
+      hot = {node:svg, move:function(cx){ show(idxOf({clientX:cx})); }, off:function(){ svg.classList.remove('is-hover'); }};
+      var r = svg.getBoundingClientRect(), sc = r.width / W, L2 = linesAt(cur);
+      tipShow(L2, r.left + x(cur) * sc, r.top + top * sc);
+      if (viaKey) say(L2);
+    }
+    function idxOf(e){ var r = svg.getBoundingClientRect(); var px = (e.clientX - r.left) / r.width * W; return Math.round((px - L) / (W - L - R) * (n - 1)); }
+    hit.addEventListener('pointermove', function(e){ show(idxOf(e)); });
+    hit.addEventListener('pointerdown', function(e){ show(idxOf(e)); });
+    svg.addEventListener('pointerleave', function(e){ if (e.pointerType !== 'touch' && hot && hot.node === svg) tipHide(); });
+    svg.addEventListener('focus', function(){ show(cur < 0 ? n - 1 : cur, true); });
+    svg.addEventListener('blur', function(){ if (hot && hot.node === svg) tipHide(); });
+    svg.addEventListener('keydown', function(e){
+      var step = {ArrowRight:1, ArrowLeft:-1, ArrowUp:1, ArrowDown:-1}[e.key];
+      if (step) { e.preventDefault(); show((cur < 0 ? n - 1 : cur) + step, true); }
+      else if (e.key === 'Home') { e.preventDefault(); show(0, true); }
+      else if (e.key === 'End') { e.preventDefault(); show(n - 1, true); }
+    });
+  }
+
+  function redrawCharts(){
+    ['n-chart', 'trend-chart'].forEach(function(id){
+      var b = $(id);
+      if (b && b._args && b.clientWidth) lineChart.apply(null, [b].concat(b._args));
+    });
+  }
+  var rsT = null;
+  window.addEventListener('resize', function(){ clearTimeout(rsT); rsT = setTimeout(redrawCharts, 200); });
+
+  function renderTip(stats){
+    var rows = (stats && Array.isArray(stats.fraud_types) ? stats.fraud_types : []).filter(function(x){ return x && x.name && isCount(x.count) && x.count > 0; });
+    var title = $('tip-title'), rank = $('tip-rank');
+    $('tip-verify').hidden = true; $('tip-more').hidden = true; $('tip-method').hidden = true;
+    $('tip-more').setAttribute('aria-expanded', 'false');
+    if (!rows.length) { title.textContent = '這個區段還沒有可疑手法的查證紀錄'; rank.textContent = ''; return; }
+    var top = rows[0], sum = rows.reduce(function(a, x){ return a + x.count; }, 0);
+    title.textContent = top.name;
+    rank.textContent = '';
+    rank.append(labelOf(stats) + '查證排行第一｜');
+    rank.append(el('b', null, fmt(top.count) + ' 件'), el('span', 'nw', '（占 ' + pct(top.count, sum) + '%）'));
+    getJSON('https://ip-135-156.nutc.edu.tw/api/public_tips?type=' + encodeURIComponent(top.name)).then(function(t){
+      if (title.textContent !== top.name || !t.ok) return;
+      if (t.verify) { $('tip-verify-text').textContent = t.verify; $('tip-verify-detail').textContent = t.verify_detail || ''; $('tip-verify').hidden = false; }
+      if (t.method) { $('tip-method').textContent = t.method; $('tip-more').hidden = false; }
+    }).catch(function(){  });
+  }
+  $('tip-more').addEventListener('click', function(){
+    var open = this.getAttribute('aria-expanded') !== 'true';
+    this.setAttribute('aria-expanded', String(open));
+    $('tip-method').hidden = !open;
+  });
+
+  function load165(){
+    $('nation-loading').hidden = false; $('nation-loading').textContent = '正在讀取…';
+    return getJSON('https://ip-135-156.nutc.edu.tw/api/public_165?' + qs()).then(function(d){
+      $('n-cases').textContent = ''; $('n-cases').append(fmt(d.total_cases), el('small', null, '件'));
+      
+      var wan = Number(d.total_losses_wan) || 0, big = wan >= 10000;
+      $('n-losses').textContent = ''; $('n-losses').append(fmt1(big ? wan / 10000 : wan), el('small', null, big ? '億元' : '萬元'));
+      var days = d.days || [];
+      setSrc('nation-src', srcNode('dash165'), d.fallback_latest ? '這個區段尚未公布，顯示 ' + shortDay(d.latest_date)
+        : '統計 ' + shortDay(d.first_date) + '～' + shortDay(d.last_date));
+      $('n-top5-title').textContent = shortDay(d.top5_date) + ' 前五名手法';
+      var box = $('n-top5'); box.textContent = '';
+      var dayRow = days.filter(function(x){ return x.date === d.top5_date; })[0];
+      var dayTotal = dayRow ? dayRow.total_cases : 0, tmax = (d.top5 || []).reduce(function(a, x){ return Math.max(a, x.cases); }, 1);
+      (d.top5 || []).forEach(function(x, i){
+        var li = el('li'); li.tabIndex = 0;
+        var ct = el('span', 'ct num', fmt(x.cases)); ct.append(el('small', null, '件'));
+        var bar = el('span', 'bar'), f = el('span'); f.style.width = Math.max(3, x.cases / tmax * 100) + '%'; bar.append(f);
+        li.append(el('span', 'no', String(i + 1)), el('span', 'nm', x.name), ct, bar); box.append(li);
+        attachTip(li, function(){
+          var L = [{text:x.name}, {text:shortDay(d.top5_date) + ' 受理 ' + fmt(x.cases) + ' 件', dot:'cases'}];
+          if (dayTotal) L.push({text:'占當天受理件數 ' + pct(x.cases, dayTotal) + '%', sub:true});
+          return L;
+        });
+      });
+      if (!(d.top5 || []).length) box.append(el('li', 'muted', '這一天沒有公布手法排行'));
+      lineChart($('n-chart'), days.map(function(x){ return shortDay(x.date); }),
+        [{cls:'cases', name:'受理件數', values:days.map(function(x){ return x.total_cases; })}],
+        {aria:'165 全國每日受理件數', unit:'件', area:true,
+         full:days.map(function(x){ return x.date.replace(/-/g, '/') + (isCount(x.total_losses) ? '｜財損 ' + fmt1(x.total_losses) + ' 萬元' : ''); })});
+      $('nation-loading').hidden = true; $('nation-body').hidden = false;
+    }).catch(function(){
+      $('nation-body').hidden = true; $('nation-loading').textContent = '目前讀不到 165 打詐儀錶板的資料';
+    });
+  }
+
+  var CASE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+  var CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+  var openBrand = '';
+  
+  function urlNode(text){ return el('span', 'url-text', text); }
+  
+  function metaNode(cls, first, codes, names){
+    var m = el('div', cls, '收錄 ' + first);
+    (codes || []).forEach(function(c, i){ m.append(i === 0 ? '・來源：' : '、', srcNode(c, (names || [])[i])); });
+    return m;
+  }
+  
+  function shortVerify(v){ return String(v || '').split('，')[0]; }
+  
+  function srcList(d, withCount){
+    var f = document.createDocumentFragment(), lists = [], auto = null;
+    (d.sources || []).forEach(function(s){ if (s.code === 'auto_found') auto = s; else lists.push(s); });
+    var cnt = function(s){ return withCount ? ' ' + fmt(s.count) + ' 個' : ''; };
+    lists.forEach(function(s, i){ if (i) f.append('、'); f.append(srcNode(s.code, s.name), cnt(s)); });
+    if (lists.length && !withCount) f.append(' 詐騙網址名單');
+    if (auto) { f.append(lists.length ? (withCount ? '、' : '，以及') : ''); f.append(srcNode('auto_found'), cnt(auto)); }
+    if (withCount && d.unlabeled_hosts > 0) f.append('、其他管道 ' + fmt(d.unlabeled_hosts) + ' 個');
+    return f;
+  }
+  function showBrand(brand, btn){
+    var box = $('case-detail');
+    document.querySelectorAll('[data-brand]').forEach(function(b){ b.setAttribute('aria-expanded', String(b === btn && openBrand !== brand)); });
+    if (openBrand === brand) { openBrand = ''; box.hidden = true; return; }
+    openBrand = brand;
+    box.hidden = false; box.textContent = ''; box.append(el('p', 'loading', '正在讀取…'));
+    getJSON('https://ip-135-156.nutc.edu.tw/api/public_brands?' + qs() + '&brand=' + encodeURIComponent(brand)).then(function(d){
+      if (openBrand !== brand) return;
+      var x = d.detail || {}; box.textContent = '';
+      box.append(el('h3', null, '仿冒「' + x.label + '」的網址（' + fmt(x.count) + ' 個網域）'));
+      if (x.official_host) { var o = el('p', 'official', '官方網站的網域：'); o.append(el('b', null, x.official_host)); box.append(o); }
+      if (x.verify) box.append(el('p', 'official', '查證：' + shortVerify(x.verify)));
+      var ul = el('ul', 'url-list'), SHOW = 6, items = x.items || [];
+      items.forEach(function(it, i){
+        var li = el('li'); li.append(urlNode(it.url));
+        li.append(metaNode('url-meta', it.first_seen.slice(0, 10), it.source_codes, it.sources));
+        if (i >= SHOW) li.hidden = true;
+        ul.append(li);
+      });
+      box.append(ul);
+      if (items.length > SHOW) {
+        var more = el('button', 'btn btn-ghost', '顯示全部 ' + items.length + ' 個'); more.type = 'button';
+        more.addEventListener('click', function(){ ul.querySelectorAll('li[hidden]').forEach(function(li){ li.hidden = false; }); more.remove(); });
+        box.append(more);
+      }
+      box.scrollIntoView({block:'nearest', behavior:'smooth'});
+    }).catch(function(){ box.textContent = ''; box.append(el('p', 'muted', '目前讀不到這個品牌的網址')); });
+  }
+  function loadBrands(){
+    $('cases-loading').hidden = false; $('cases-loading').textContent = '正在讀取…';
+    $('case-cards').textContent = ''; $('case-detail').hidden = true; openBrand = ''; $('brand-rank').hidden = true;
+    return getJSON('https://ip-135-156.nutc.edu.tw/api/public_brands?' + qs()).then(function(d){
+      var list = d.brands || [], recent = d.recent || [];
+      setSrc('cases-src', srcList(d, false), d.snapshot_at ? '更新於 ' + shortTime(d.snapshot_at) : '');
+      if (!list.length) { $('cases-loading').textContent = '這個區段沒有新收錄的仿冒網域'; return; }
+      $('cases-loading').hidden = true;
+      
+      recent.forEach(function(c){
+        var card = el('div', 'case flat');
+        var ic = el('span', 'case-ic'); ic.innerHTML = CASE_ICON;
+        var body = el('div', 'case-body');
+        body.append(el('div', 'case-title', c.label), urlNode(c.url));
+        body.lastChild.className = 'case-url';
+        body.append(metaNode('case-meta', shortTime(c.first_seen), c.source_codes, c.sources));
+        if (c.verify) body.append(el('div', 'case-verify', '查證：' + shortVerify(c.verify)));
+        card.append(ic, body);
+        $('case-cards').append(card);
+      });
+      
+      if (list.length >= 3 && d.total_hosts >= 10) {
+        var rows = $('brand-rows'); rows.textContent = '';
+        var max = list[0].count;
+        list.slice(0, 10).forEach(function(b){
+          var li = el('li');
+          var r = el('button', 'brand-row clickable'); r.type = 'button'; r.dataset.brand = b.brand; r.setAttribute('aria-expanded', 'false');
+          r.append(el('span', 'nm', b.label));
+          var ct = el('span', 'ct num', fmt(b.count)); ct.append(el('small', null, '個網域')); r.append(ct);
+          r.insertAdjacentHTML('beforeend', CHEV);
+          var bar = el('span', 'bar'); var f = el('span'); f.style.width = Math.max(2, b.count / max * 100) + '%'; bar.append(f); r.append(bar);
+          r.addEventListener('click', function(){ showBrand(b.brand, r); });
+          attachTip(r, function(){ return [{text:'仿冒 ' + b.label}, {text:fmt(b.count) + ' 個網域'}, {text:'占全部仿冒網域 ' + pct(b.count, d.total_hosts) + '%', sub:true}]; });
+          li.append(r); rows.append(li);
+        });
+        
+        $('brand-rank-sub').textContent = (d.capped ? d.note : labelOf(d) + '新收錄') + '，共 ' + fmt(d.total_hosts) + ' 個網域，點選品牌可查看全部網址';
+        setSrc('brand-rank-src', srcList(d, true));
+        $('brand-rank').hidden = false;
+      }
+    }).catch(function(){ $('cases-loading').textContent = '目前讀不到仿冒網域的資料'; });
+  }
+
+  var quiz = null;
+  function loadQuiz(){
+    $('quiz-loading').hidden = false; $('quiz-loading').textContent = '正在抽題…'; $('quiz-body').hidden = true;
+    getJSON('https://ip-135-156.nutc.edu.tw/api/public_quiz').then(function(q){
+      quiz = q;
+      $('quiz-content').textContent = q.content;
+      $('quiz-src').textContent = q.source_line || '';
+      $('quiz-result').hidden = true; $('quiz-next').hidden = true;
+      document.querySelectorAll('.choice').forEach(function(b){ b.disabled = false; b.classList.remove('is-picked'); });
+      $('quiz-loading').hidden = true; $('quiz-body').hidden = false;
+    }).catch(function(){ $('quiz-loading').textContent = '目前抽不到題目'; });
+  }
+  document.querySelectorAll('.choice').forEach(function(b){
+    b.addEventListener('click', function(){
+      if (!quiz) return;
+      var pickScam = b.dataset.pick === 'scam', right = pickScam === !!quiz.is_scam;
+      document.querySelectorAll('.choice').forEach(function(x){ x.disabled = true; });
+      b.classList.add('is-picked');
+      var r = $('quiz-result'); r.textContent = '';
+      r.append(el('b', null, (right ? '答對了｜' : '再想一想｜') + (quiz.is_scam ? '這是詐騙訊息' + (quiz.fraud_type ? '（' + quiz.fraud_type + '）' : '') : '這是真實通知')));
+      if ((quiz.explain_points || []).length) {
+        var ul = el('ul'); quiz.explain_points.forEach(function(p){ ul.append(el('li', null, String(p).replace(/^[・•]\s*/, ''))); }); r.append(ul);
+      }
+      r.hidden = false; $('quiz-next').hidden = false;
+    });
+  });
+  $('quiz-next').addEventListener('click', loadQuiz);
+
+  var mix = null;
+  var MIX = {high:'高度可疑', mid:'有可疑特徵', low:'未見明顯詐騙特徵'};
+  function drawDonut(){
+    if (!mix) return;
+    var C = 2 * Math.PI * 64, offset = 0;
+    ['high','mid','low'].forEach(function(k){
+      var seg = document.querySelector('.donut .seg.' + k);
+      var len = mix.total ? C * mix[k] / mix.total : 0;
+      seg.style.strokeDashoffset = String(-offset);
+      seg.style.strokeDasharray = len + ' ' + (C - len);
+      offset += len;
+    });
+  }
+  
+  function mixHot(k){
+    var donut = document.querySelector('.donut');
+    donut.classList.toggle('has-hot', !!k);
+    document.querySelectorAll('.donut .seg, #mix-legend li').forEach(function(e){ e.classList.toggle('is-hot', !!k && e.dataset.k === k); });
+    if (!mix) return;
+    $('mix-total').textContent = fmt(k ? mix[k] : mix.total);
+    $('mix-center-label').textContent = k ? MIX[k] + ' ' + pct(mix[k], mix.total) + '%' : '次判讀';
+  }
+  function mixLines(k){ return mix ? [{text:MIX[k], dot:k === 'mid' ? 'medium' : k}, {text:fmt(mix[k]) + ' 次'}, {text:'占全部判讀 ' + pct(mix[k], mix.total) + '%', sub:true}] : [{text:MIX[k]}]; }
+  document.querySelectorAll('.donut .seg, #mix-legend li').forEach(function(node){
+    var k = node.dataset.k;
+    attachTip(node, function(){ return mixLines(k); }, function(on){ mixHot(on ? k : ''); });
+  });
+
+  var RANK_SHOW = 5, rankOpen = false;
+  function applyRankFold(){
+    var rows = $('ranking-rows').children, btn = $('ranking-more');
+    for (var i = 0; i < rows.length; i++) rows[i].hidden = !rankOpen && i >= RANK_SHOW;
+    btn.hidden = rows.length <= RANK_SHOW;
+    btn.setAttribute('aria-expanded', String(rankOpen));
+    btn.querySelector('span').textContent = rankOpen ? '只顯示前 ' + RANK_SHOW + ' 名' : '顯示全部 ' + rows.length + ' 項';
+  }
+  $('ranking-more').addEventListener('click', function(){ rankOpen = !rankOpen; applyRankFold(); });
+
+  function loadStats(){
+    $('stats-loading').hidden = false; $('stats-loading').textContent = '正在讀取…';
+    return getJSON('https://ip-135-156.nutc.edu.tw/api/public_stats?' + qs() + '&limit=all').then(function(d){
+      setRangeLabels(labelOf(d));
+      setSrc('stats-src', '詐不倒使用者查證', d.updated_at ? '更新於 ' + shortTime(d.updated_at) : '');
+      document.querySelectorAll('.kpi[data-field]').forEach(function(card){
+        if (card.hasAttribute('data-keep-hidden')) return;
+        var n = d[card.dataset.field];
+        if (isCount(n)) { card.querySelector('.kpi-value').textContent = fmt(n); card.hidden = false; }
+        else card.hidden = true;
+      });
+      var rows = Array.isArray(d.fraud_types) ? d.fraud_types.filter(function(x){ return x && typeof x.name === 'string' && x.name.trim() && isCount(x.count) && x.count > 0; }) : [];
+      var box = $('ranking-rows'); box.textContent = '';
+      var max = rows.length ? rows[0].count : 1, sum = rows.reduce(function(a, x){ return a + x.count; }, 0);
+      rows.forEach(function(item, i){
+        var li = el('li', 'rank-row'); li.tabIndex = 0;
+        var cnt = el('span', 'rank-count num', fmt(item.count)); cnt.append(el('small', null, '件'));
+        var track = el('span', 'rank-track'), fill = el('span', 'rank-fill'); fill.style.width = Math.max(1.5, item.count / max * 100) + '%'; track.append(fill);
+        li.append(el('span', 'rank-no', String(i + 1)), el('span', 'rank-name', item.name), cnt, track); box.append(li);
+        attachTip(li, function(){ return [{text:'第 ' + (i + 1) + ' 名｜' + item.name}, {text:fmt(item.count) + ' 件'}, {text:'占可疑內容 ' + pct(item.count, sum) + '%', sub:true}]; });
+      });
+      rankOpen = false; applyRankFold();
+      $('ranking-empty').hidden = rows.length > 0;
+      renderTip(d);
+      var ok3 = isCount(d.high_risk_count) && isCount(d.medium_risk_count) && isCount(d.low_risk_count);
+      var total = ok3 ? d.high_risk_count + d.medium_risk_count + d.low_risk_count : 0;
+      if (total > 0) {
+        mix = {high:d.high_risk_count, mid:d.medium_risk_count, low:d.low_risk_count, total:total};
+        mixHot('');
+        document.querySelectorAll('#mix-legend b').forEach(function(e){
+          var n = d[e.dataset.key]; e.textContent = fmt(n); e.append(el('small', null, pct(n, total) + '%'));
+        });
+        $('mix-body').hidden = false; $('mix-empty').hidden = true; drawDonut();
+      } else { mix = null; $('mix-body').hidden = true; $('mix-empty').hidden = false; }
+      $('stats-loading').hidden = true; $('stats-body').hidden = false;
+      $('status').classList.remove('is-off');
+      $('status-text').textContent = '資料更新時間　' + String(d.updated_at || '').slice(0, 16);
+      return true;
+    }).catch(function(e){
+      $('stats-body').hidden = true;
+      $('stats-loading').textContent = e && e.status === 400 ? (e.message || '日期不正確') : '目前讀不到詐不倒的查證統計';
+      if (!(e && e.status === 400)) { $('status').classList.add('is-off'); $('status-text').textContent = '目前讀不到資料'; $('tip-title').textContent = '目前讀不到資料'; }
+      return false;
+    });
+  }
+  function loadTrend(){
+    return getJSON('https://ip-135-156.nutc.edu.tw/api/public_trend?' + qs()).then(function(d){
+      var pts = d.points || [], L = d.labels || {};
+      var hourly = d.bucket === 'hour';
+      $('trend-sub').textContent = hourly ? '每小時各風險等級的判讀次數' : '每天各風險等級的判讀次數';
+      var lab = pts.map(function(p){ return hourly ? shortDay(p.t) + ' ' + p.t.slice(11, 16) : shortDay(p.t); });
+      var full = pts.map(function(p){ return hourly ? p.t.slice(0, 10).replace(/-/g, '/') + ' ' + p.t.slice(11, 16) : p.t.slice(0, 10).replace(/-/g, '/'); });
+      var series = [
+        {cls:'high', name:L.high || '高度可疑', values:pts.map(function(p){ return p.high; })},
+        {cls:'medium', name:L.medium || '有可疑特徵', values:pts.map(function(p){ return p.medium; })},
+        {cls:'low', name:L.low || '未見明顯詐騙特徵', values:pts.map(function(p){ return p.low; })}
+      ];
+      lineChart($('trend-chart'), lab, series, {aria:'各風險等級的判讀次數趨勢', unit:'次', full:full, total:true});
+      var lg = $('trend-legend'); lg.textContent = '';
+      series.forEach(function(s){ var li = el('li', s.cls); li.append(el('i'), s.name); lg.append(li); });
+    }).catch(function(){ $('trend-chart').textContent = ''; $('trend-chart').append(el('p', 'muted', '目前讀不到趨勢資料')); });
+  }
+  function loadAll(){
+    tipHide();
+    var jobs = [loadStats(), loadTrend(), load165(), loadBrands()];
+    return Promise.all(jobs).then(function(r){
+      redrawCharts();
+      var anyOk = r[0] !== false || !$('nation-body').hidden || $('case-cards').children.length;
+      $('empty').hidden = !!anyOk;
+    });
+  }
+
+  var menu = $('range-menu'), form = $('custom-form');
+  menu.addEventListener('click', function(ev){
+    var b = ev.target.closest('button[data-range]'); if (!b) return;
+    menu.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+    if (b.dataset.range === 'custom') {
+      form.hidden = false;
+      var today = new Date(), iso = function(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+      if (!$('custom-to').value) $('custom-to').value = iso(today);
+      if (!$('custom-from').value) { var f = new Date(today); f.setDate(f.getDate() - 13); $('custom-from').value = iso(f); }
+      $('custom-from').max = $('custom-to').max = iso(today);
+      $('custom-from').focus();
+      return;
+    }
+    form.hidden = true;
+    state = {range:b.dataset.range, from:'', to:''};
+    loadAll();
+  });
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f = $('custom-from').value, t = $('custom-to').value, err = $('custom-err');
+    if (!f || !t || f > t) { err.textContent = '開始日期不能晚於結束日期'; err.hidden = false; return; }
+    err.hidden = true;
+    state = {range:'custom', from:f, to:t};
+    loadAll();
+  });
+
+  var rb = $('refresh-btn');
+  rb.addEventListener('click', function(){
+    rb.classList.add('is-spin'); rb.disabled = true;
+    loadAll().then(function(){ rb.classList.remove('is-spin'); rb.disabled = false; });
+  });
+
+  loadAll();
+  loadQuiz();
+})();
+</script>
+
+<!-- 伺服器狀態提示（GitHub Pages 版才有；build_home_pages.py 加的） -->
+<div id="srv-down" role="status" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff4e5;color:#7a3d00;border-top:1px solid #f0c27b;box-shadow:0 -2px 8px rgba(0,0,0,.12);padding:10px 16px;font-size:15px;line-height:1.5;text-align:center">
+  詐不倒伺服器目前暫時無法連線。網頁說明與 App 下載不受影響，查證功能請稍後再試。
+</div>
+<script>
+(function(){
+  var box = document.getElementById('srv-down');
+  if (!box || !window.fetch) return;
+  var done = false;
+  var show = function(){ if (!done) { done = true; box.style.display = 'block'; } };
+  var timer = setTimeout(show, 8000);
+  fetch('https://ip-135-156.nutc.edu.tw/api/line_account', {cache: 'no-store'})
+    .then(function(r){ clearTimeout(timer); if (!r.ok) show(); else done = true; })
+    .catch(function(){ clearTimeout(timer); show(); });
+})();
+</script>
+</body>
+</html>
